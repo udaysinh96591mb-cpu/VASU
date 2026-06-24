@@ -1,0 +1,6 @@
+{
+  "name": "Vasupujya Dental Website",
+  "description": "A premium pediatric dental clinic website in Ahmedabad",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
